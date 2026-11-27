@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+y#!/usr/bin/env bash
 # =====================================================================
 # Tableau için metrik view'larını CSV olarak dışa aktarır.
 # Kullanım (proje klasöründe):  bash scripts/export_tableau.sh
