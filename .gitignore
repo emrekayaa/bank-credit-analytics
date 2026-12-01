@@ -4,3 +4,6 @@ data/
 tableau/*.twbx
 tableau/*.twbx
 tableau/*.twb
+models/
+Claude outputs/
+.DS_Store
