@@ -1,0 +1,136 @@
+degisken,grup,woe,puan
+amt_goods_price,"[440239.50, 450117.00)",-0.6064154143444288,30.0
+amt_goods_price,"[344970.00, 440239.50)",-0.41589967472827244,32.0
+amt_goods_price,"[273510.00, 344970.00)",-0.20993387194769814,35.0
+amt_goods_price,Missing,-0.05624048483418574,36.0
+amt_goods_price,"[204957.00, 273510.00)",-0.040993387269684024,37.0
+amt_goods_price,"[159750.00, 204957.00)",-0.008395697020640523,37.0
+amt_goods_price,"[450117.00, 677889.00)",0.05851894959529239,38.0
+amt_goods_price,"(-inf, 159750.00)",0.19355255084201847,40.0
+amt_goods_price,"[677889.00, 900045.00)",0.2504473907395894,40.0
+amt_goods_price,"[900045.00, 1272687.75)",0.4008754531326302,42.0
+amt_goods_price,"[1272687.75, inf)",0.6928397825731247,46.0
+buro_borc_tutar_orani,"[0.94, inf)",-0.5255476766098429,30.0
+buro_borc_tutar_orani,"[0.87, 0.94)",-0.3403327261621248,33.0
+buro_borc_tutar_orani,"[0.81, 0.87)",-0.2658888847447542,34.0
+buro_borc_tutar_orani,"[0.72, 0.81)",-0.09139453662310205,36.0
+buro_borc_tutar_orani,"[0.65, 0.72)",0.021586584525852253,37.0
+buro_borc_tutar_orani,Missing,0.03667400194123173,38.0
+buro_borc_tutar_orani,"[0.54, 0.65)",0.11759498287477778,39.0
+buro_borc_tutar_orani,"[0.00, 0.54)",0.20712133911823652,40.0
+buro_borc_tutar_orani,"(-inf, 0.00)",0.36342745272830795,42.0
+buro_kredi_gecmisi_yil,"(-inf, 0.95)",-0.5529567670777052,34.0
+buro_kredi_gecmisi_yil,"[0.95, 1.65)",-0.3592649021236058,35.0
+buro_kredi_gecmisi_yil,Missing,-0.25329563369608804,36.0
+buro_kredi_gecmisi_yil,"[1.65, 2.75)",-0.1853777877024711,36.0
+buro_kredi_gecmisi_yil,"[2.75, 3.65)",-0.04882017370312218,37.0
+buro_kredi_gecmisi_yil,"[3.65, 4.25)",0.03268009458756792,37.0
+buro_kredi_gecmisi_yil,"[4.95, 6.25)",0.22254774668833605,38.0
+buro_kredi_gecmisi_yil,"[4.25, 4.95)",0.1345005215085047,38.0
+buro_kredi_gecmisi_yil,"[6.85, 7.75)",0.3256489489101673,39.0
+buro_kredi_gecmisi_yil,"[6.25, 6.85)",0.24303756675634341,39.0
+buro_kredi_gecmisi_yil,"[7.75, inf)",0.4128042505986432,39.0
+days_employed,"[-952.50, inf)",-0.36445947087413705,34.0
+days_employed,"[-1404.50, -952.50)",-0.24767864228879813,35.0
+days_employed,"[-1789.50, -1404.50)",-0.15553377108908611,36.0
+days_employed,"[-2447.50, -1789.50)",0.007576374473801954,37.0
+days_employed,"[-2905.50, -2447.50)",0.14294597896633443,38.0
+days_employed,"[-3422.50, -2905.50)",0.15884454666560519,39.0
+days_employed,"[-4354.50, -3422.50)",0.29634905017224006,40.0
+days_employed,Missing,0.430914832299455,41.0
+days_employed,"[-5813.50, -4354.50)",0.4335364374077591,41.0
+days_employed,"(-inf, -5813.50)",0.652867076882364,43.0
+ext_source_1,"(-inf, 0.27)",-0.7285825287660642,26.0
+ext_source_1,"[0.27, 0.41)",-0.1433224866818027,35.0
+ext_source_1,Missing,-0.06163252136013966,36.0
+ext_source_1,"[0.41, 0.53)",0.19207793209755752,40.0
+ext_source_1,"[0.53, 0.62)",0.4281231858090326,44.0
+ext_source_1,"[0.62, 0.70)",0.5540423881296959,46.0
+ext_source_1,"[0.70, inf)",1.0469655674336351,53.0
+ext_source_2,"(-inf, 0.14)",-1.158063571034008,11.0
+ext_source_2,"[0.14, 0.25)",-0.6502000088433855,22.0
+ext_source_2,"[0.25, 0.35)",-0.40299819287028177,28.0
+ext_source_2,"[0.35, 0.41)",-0.2575754698404648,31.0
+ext_source_2,"[0.41, 0.49)",-0.10274616029494824,35.0
+ext_source_2,"[0.49, 0.55)",0.07805598082292428,39.0
+ext_source_2,Missing,0.1254184911834997,40.0
+ext_source_2,"[0.55, 0.59)",0.1818710773004079,41.0
+ext_source_2,"[0.59, 0.62)",0.22665273184391896,42.0
+ext_source_2,"[0.62, 0.64)",0.35019632650046295,45.0
+ext_source_2,"[0.64, 0.66)",0.4287714168382985,47.0
+ext_source_2,"[0.66, 0.68)",0.5396488652274893,49.0
+ext_source_2,"[0.68, 0.71)",0.6328622637435101,52.0
+ext_source_2,"[0.71, 0.73)",0.822758117746724,56.0
+ext_source_2,"[0.73, inf)",1.1042805304460572,62.0
+ext_source_3,"(-inf, 0.18)",-1.172919900326278,14.0
+ext_source_3,"[0.18, 0.31)",-0.6196823809609223,25.0
+ext_source_3,"[0.31, 0.37)",-0.24932024708742898,32.0
+ext_source_3,Missing,-0.16028432064024403,34.0
+ext_source_3,"[0.37, 0.43)",-0.13135779343493922,35.0
+ext_source_3,"[0.43, 0.50)",0.09722994430276702,39.0
+ext_source_3,"[0.50, 0.57)",0.3478575690624457,44.0
+ext_source_3,"[0.57, 0.62)",0.5430412823083377,48.0
+ext_source_3,"[0.62, 0.70)",0.6984058256871271,51.0
+ext_source_3,"[0.70, 0.77)",0.908464560748885,55.0
+ext_source_3,"[0.77, inf)",1.0323852050839477,57.0
+gec_taksit_orani,"[0.33, inf)",-0.5503972828194242,30.0
+gec_taksit_orani,"[0.16, 0.21)",-0.27861139827046977,34.0
+gec_taksit_orani,"[0.21, 0.33)",-0.2958248777518992,34.0
+gec_taksit_orani,"[0.08, 0.16)",-0.15684686018258698,35.0
+gec_taksit_orani,"[0.05, 0.08)",-0.055866762825618345,36.0
+gec_taksit_orani,"[0.03, 0.05)",0.028460589956981728,38.0
+gec_taksit_orani,"(-inf, 0.03)",0.19013576053564227,39.0
+gec_taksit_orani,Missing,0.3441181716373493,41.0
+kart_limit_asimi_ay_orani,"[0.19, inf)",-0.8016590494674317,29.0
+kart_limit_asimi_ay_orani,"[0.04, 0.19)",-0.14017095518253792,36.0
+kart_limit_asimi_ay_orani,Missing,0.02966235104929073,37.0
+kart_limit_asimi_ay_orani,"(-inf, 0.04)",0.3080126644350509,40.0
+kart_ort_kullanim_12ay,"[0.49, inf)",-0.7030102496685411,32.0
+kart_ort_kullanim_12ay,Missing,0.03964992932976017,37.0
+kart_ort_kullanim_12ay,"(-inf, 0.49)",0.2782900064561454,39.0
+kredi_mal_orani,"[1.31, inf)",-0.5133196736482537,28.0
+kredi_mal_orani,"[1.20, 1.31)",-0.347735461790148,31.0
+kredi_mal_orani,"[1.16, 1.20)",-0.10027894839504481,35.0
+kredi_mal_orani,Missing,-0.05624048483418574,36.0
+kredi_mal_orani,"[1.13, 1.16)",0.12993136622713683,39.0
+kredi_mal_orani,"[1.10, 1.13)",0.14750662189716165,40.0
+kredi_mal_orani,"(-inf, 1.10)",0.25622062111313665,42.0
+max_gecikme_gun_12ay,"[4.50, inf)",-0.6812577029964081,29.0
+max_gecikme_gun_12ay,"[0.50, 4.50)",-0.22491101784507808,34.0
+max_gecikme_gun_12ay,"[-0.50, 0.50)",0.07441193204660236,38.0
+max_gecikme_gun_12ay,Missing,0.029723842464352807,38.0
+max_gecikme_gun_12ay,"[-2.50, -0.50)",0.26594898293462127,40.0
+max_gecikme_gun_12ay,"[-8.50, -2.50)",0.26827142717773583,41.0
+max_gecikme_gun_12ay,"(-inf, -8.50)",0.2983725454351183,41.0
+occupation_type,['Drivers' 'Waiters/barmen staff' 'Low-skill Laborers'],-0.4230382385360318,33.0
+occupation_type,['Cooking staff' 'Security staff' 'Laborers'],-0.28679126800302857,34.0
+occupation_type,['Sales staff' 'Cleaning staff'],-0.19484283331128752,35.0
+occupation_type,Missing,0.22417645353004256,40.0
+occupation_type,"['Core staff' 'HR staff' 'Medicine staff' 'Private service staff'
+ 'Secretaries' 'Realty agents']",0.22855508604422536,40.0
+occupation_type,['Managers' 'IT staff'],0.2706198298103894,40.0
+occupation_type,['Accountants' 'High skill tech staff'],0.4011288056241855,41.0
+organization_type,"['Industry: type 4' 'Industry: type 3' 'Cleaning' 'Realtor' 'Construction'
+ 'Restaurant' 'Industry: type 1' 'Transport: type 3' 'Industry: type 13'
+ 'Industry: type 8']",-0.4037411511212589,33.0
+organization_type,['Agriculture' 'Security' 'Self-employed' 'Trade: type 3'],-0.2545524316784016,35.0
+organization_type,"['Legal Services' 'Transport: type 4' 'Business Entity Type 3'
+ 'Trade: type 7']",-0.15513994004102688,36.0
+organization_type,"['Housing' 'Mobile' 'Religion' 'Business Entity Type 1' 'Industry: type 6'
+ 'Advertising' 'Trade: type 1' 'Postal' 'Business Entity Type 2'
+ 'Industry: type 11']",-0.04986525024171387,37.0
+organization_type,"['Services' 'Transport: type 2' 'Kindergarten' 'Other' 'Industry: type 2'
+ 'Industry: type 7']",0.08846550428811663,38.0
+organization_type,"['Insurance' 'Medicine' 'Trade: type 2' 'Telecom' 'Electricity'
+ 'Industry: type 9' 'Emergency' 'Government']",0.18731614394682958,39.0
+organization_type,"['Industry: type 12' 'Transport: type 1' 'University'
+ 'Security Ministries' 'Trade: type 6' 'Trade: type 4' 'Police' 'Bank'
+ 'Military' 'XNA' 'Hotel' 'Culture' 'Industry: type 5' 'Industry: type 10'
+ 'Trade: type 5' 'School']",0.4306224955981381,42.0
+red_orani,"[0.59, inf)",-0.7451910398450753,27.0
+red_orani,"[0.47, 0.59)",-0.45397643606385335,31.0
+red_orani,"[0.33, 0.47)",-0.23528871628317116,34.0
+red_orani,"[0.24, 0.33)",-0.060645516065795484,36.0
+red_orani,"(-inf, 0.14)",0.14639622067928798,39.0
+red_orani,"[0.14, 0.24)",0.10789443389744516,39.0
+red_orani,Missing,0.35530808508273226,42.0
