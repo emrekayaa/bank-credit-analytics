@@ -7,3 +7,4 @@ tableau/*.twb
 models/
 Claude outputs/
 .DS_Store
+.ipynb_checkpoints/
