@@ -28,6 +28,8 @@ export_view metrics.v_red_nedenleri       red_nedenleri.csv
 export_view metrics.mv_dpd_dagilimi       dpd_dagilimi.csv
 export_view metrics.mv_roll_rate          roll_rate.csv
 export_view metrics.mv_veri_kalitesi      veri_kalitesi.csv
+export_view metrics.v_huni_uzun           huni_uzun.csv
+export_view metrics.v_roll_ozet           roll_ozet.csv
 
 echo
 echo "Tamamlandı. Dosyalar ve satır sayıları (başlık satırı dahil):"
